@@ -400,25 +400,24 @@ This is a dockerized sample to build a very simple [`CRUD`](https://en.wikipedia
 
   POST 192.168.64.128:8080/api/movies
 
-  ![](file://D:\docker document\api-insertMovie.jpg?msec=1657887456873)
+  ![api-insertMovie](https://user-images.githubusercontent.com/108535307/179351658-d1950e29-2930-4c0d-9ac6-ab6fbae90164.jpg)
 
   Show movies list
 
   GET 192.168.64.128:8080/api/movies
 
-  ![](D:\docker document\api-listMovies.jpg)
+  ![api-listMovies](https://user-images.githubusercontent.com/108535307/179351677-956e47f5-efa2-4796-839f-8d66c0351b24.jpg)
 
   update movie
 
   POST 192.168.64.128:8080/api/update
 
-  ![](D:\docker document\updateMovie.jpg)
+  ![updateMovie](https://user-images.githubusercontent.com/108535307/179351681-44e0cc7f-b14d-493f-b2ef-8b7b69ad8ffd.jpg)
 
   delete movie
 
   POST 192.168.64.128:8080/api/delete
 
-  ![](D:\docker document\deleteMovie.jpg)
-
+  ![deleteMovie](https://user-images.githubusercontent.com/108535307/179351688-b0a0f2f7-fe19-45cc-86f1-787e4ea21e4d.jpg)
 
 
