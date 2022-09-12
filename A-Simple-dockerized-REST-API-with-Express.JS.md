@@ -392,7 +392,7 @@ This is a dockerized sample to build a very simple [`CRUD`](https://en.wikipedia
 
    Enter your username and password of mongo-express that saved in mongo-express_env
 
-  ![](file://D:\docker document\mongo-express-login.jpg?msec=1657887456862)
+  ![mongo-express-login](https://user-images.githubusercontent.com/108535307/189728621-529d3a40-16fd-4e6f-a828-1661eaf9b000.jpg)
 
 - **Test backend service**
 
